@@ -1,0 +1,10 @@
+version = 1
+
+[wokwi]
+firmware = "target/avr-none/debug/arduino-data-framing.elf"
+
+[[files]]
+path = "src/main.rs"
+
+[[files]]
+path = "Cargo.toml"
